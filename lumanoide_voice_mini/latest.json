@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "project": "lumanoide_voice_mini",
+  "version": "0.9.0",
+  "date": "2026-12-11",
+  "file": "lumanoide_voice_mini-0.9.0.bin",
+  "size": 2039120,
+  "sha256": "0d6df275795bdfe78513d5c227b97fc10aaf3141acffb5c4afacea24742bbb49",
+  "notes": "- Firmware-updates via GitHub: elke dag zoeken, melding in de webapp en installeren met één knop\n- Firmware uploaden via de webapp of ota.py, met terugval op de vorige versie"
+}
