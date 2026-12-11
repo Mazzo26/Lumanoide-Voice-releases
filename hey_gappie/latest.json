@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.1",
-  "date": "2026-12-11",
-  "file": "hey_gappie-0.9.1.bin",
-  "size": 1988496,
-  "sha256": "1f8d3b0d61c6d3628bdc4dbb77fe37d133aec8f7dcd8cea06eb45db32aa3acbf",
-  "notes": "- Firmware-updates via GitHub: elke dag zoeken, melding in de webapp en installeren met één knop\n- Firmware uploaden via de webapp of ota.py, met terugval op de vorige versie"
+  "version": "0.9.2",
+  "date": "2026-12-12",
+  "file": "hey_gappie-0.9.2.bin",
+  "size": 1989256,
+  "sha256": "cc43a6d9593f8e7fdbe3fc663404c682c40b541081b687ab13deb9ac91cd66b2",
+  "notes": "- Alleen nog ondertekende firmware: updates via GitHub, de webapp of ota.py moeten met de firmwaresleutel ondertekend zijn"
 }

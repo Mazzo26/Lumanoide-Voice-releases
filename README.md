@@ -14,8 +14,10 @@ and the firmware image it names. A device reads the feed of its own variant from
 when **Zoeken naar updates** is pressed in its web app, and offers **Installeren** for a
 newer version.
 
-The device checks every image before it starts it: the variant, the size and SHA-256 from
-the feed, and the image's own hash. A new firmware runs on trial: if Wi-Fi and the web app
+Every image is signed: it ends in 72 bytes, "LVSIG01" and an ECDSA P-256 signature over the
+SHA-256 of the image. From 0.9.2 on, a device starts only an image signed with the firmware
+key built into it. It also checks the variant, the size and SHA-256 from the feed, and the
+image's own hash. A new firmware runs on trial: if Wi-Fi and the web app
 do not work within three minutes, the device goes back to the previous firmware.
 
 These images update a device that already runs Lumanoide Voice 0.9.0 or later, with the
