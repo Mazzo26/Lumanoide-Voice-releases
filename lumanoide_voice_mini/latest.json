@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.2",
-  "date": "2026-12-12",
-  "file": "lumanoide_voice_mini-0.9.2.bin",
-  "size": 2039848,
-  "sha256": "b424d32319558a3a84a835d61b1b4fe3d382f36860db499cf5998b1cec29e95a",
-  "notes": "- Alleen nog ondertekende firmware: updates via GitHub, de webapp of ota.py moeten met de firmwaresleutel ondertekend zijn"
+  "version": "0.9.3",
+  "date": "2026-12-13",
+  "file": "lumanoide_voice_mini-0.9.3.bin",
+  "size": 2040552,
+  "sha256": "ce7935efb39aaf30c647c78397f3d33ad8899fb8f4ba296b259fdcd12e9c88a9",
+  "notes": "- Foutgeluid als de ElevenLabs-agent na 20 s geen antwoord geeft."
 }
