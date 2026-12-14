@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.10",
+  "version": "0.9.11",
   "date": "2026-12-14",
-  "file": "lumanoide_voice_mini-0.9.10.bin",
-  "size": 2050248,
-  "sha256": "7006306602c8060cb130e57deaf96bf482e608b2991778c6d4ab85bc3156df4c",
-  "notes": "- Koplampen/toplicht ademen tijdens nadenken (alleen tram)."
+  "file": "lumanoide_voice_mini-0.9.11.bin",
+  "size": 2050648,
+  "sha256": "bdbea573537d40cd35f93927816459fc4103a5f459c0032993404e79b72836db",
+  "notes": "- Zachte vragen van verder weg worden automatisch versterkt voordat ze naar ElevenLabs gaan."
 }

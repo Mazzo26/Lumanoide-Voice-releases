@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.10",
+  "version": "0.9.11",
   "date": "2026-12-14",
-  "file": "hey_gappie-0.9.10.bin",
-  "size": 1999976,
-  "sha256": "9f184e3de877164ff06d4ad45bfed3f35d6c505c0a79b0f6ca81e60977bcd6e9",
-  "notes": "- Koplampen ademen mee met het toplicht tijdens nadenken en spreken; wekwoord bij Gappie ook iets zachter (-32 dBFS)."
+  "file": "hey_gappie-0.9.11.bin",
+  "size": 2000376,
+  "sha256": "ad0bd82d408aca83e48caa12334622b6ee6764467b44be71af5fcc7fa27d42a6",
+  "notes": "- Zachte vragen van verder weg worden automatisch versterkt voordat ze naar ElevenLabs gaan."
 }
