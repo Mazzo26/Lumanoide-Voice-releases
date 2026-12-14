@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "date": "2026-12-14",
-  "file": "hey_gappie-0.9.5.bin",
-  "size": 1990936,
-  "sha256": "57907b12a18b6e14aa88207417f7cefc17eac408511ff1cbf91d2e8ff3b75c4b",
-  "notes": "- Lichtsignalen met koplampen en contourverlichting bij het omroepen van een TramOps-stremming; dienstregeling altijd precies, zonder grappen."
+  "file": "hey_gappie-0.9.6.bin",
+  "size": 1993592,
+  "sha256": "6672814319d67726cb0b5700da47cf32f4394528d37f484d9e9c1dc36c00090e",
+  "notes": "- Minder haperingen in de spraak (slimmere buffer) en een kaart Spraakkwaliteit bij Geluid."
 }
