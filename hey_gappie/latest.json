@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.8",
+  "version": "0.9.9",
   "date": "2026-12-14",
-  "file": "hey_gappie-0.9.8.bin",
-  "size": 1998136,
-  "sha256": "47363e0df6982a0868d725c8c3b5251764e89c9c78795a93174c231d8d94976a",
-  "notes": "- Laatste gebeurtenissen tonen ook welke berichten ElevenLabs stuurt (om het wachten na een antwoord te onderzoeken)."
+  "file": "hey_gappie-0.9.9.bin",
+  "size": 1999768,
+  "sha256": "1b4b39c98addde2970c105b3868a4d14cc710512f5c8fd70459df5b0ba27cfe5",
+  "notes": "- Geen 4 seconden wachten meer na een antwoord; laatste gebeurtenissen tonen het wekwoord en hoeveel geluid naar ElevenLabs ging."
 }

@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.8",
+  "version": "0.9.9",
   "date": "2026-12-14",
-  "file": "lumanoide_voice_mini-0.9.8.bin",
-  "size": 2048456,
-  "sha256": "270dbdb6cbc68d1170949ddaa7bd1561a08a062acadc21f8a689ee84689cbab9",
-  "notes": "- Laatste gebeurtenissen tonen ook welke berichten ElevenLabs stuurt (om het wachten na een antwoord te onderzoeken)."
+  "file": "lumanoide_voice_mini-0.9.9.bin",
+  "size": 2050072,
+  "sha256": "d774826b1f05bc70109831fbaf37132f9be4b598c53e8a5bfb3255682985cf81",
+  "notes": "- Geen 4 seconden wachten meer na een antwoord; laatste gebeurtenissen tonen het wekwoord en hoeveel geluid naar ElevenLabs ging."
 }
