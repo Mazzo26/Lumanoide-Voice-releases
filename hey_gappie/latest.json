@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "date": "2026-12-14",
-  "file": "hey_gappie-0.9.4.bin",
-  "size": 1989944,
-  "sha256": "79b9e9c64aa67cc5e0ad7e359ec2b0061ba59facafda6964d348bfad4cfce105",
-  "notes": "- Wekwoord Hey Gappie v5: herkent je beter, ook andere stemmen, met de opnames van de trainingspagina."
+  "file": "hey_gappie-0.9.5.bin",
+  "size": 1990936,
+  "sha256": "57907b12a18b6e14aa88207417f7cefc17eac408511ff1cbf91d2e8ff3b75c4b",
+  "notes": "- Lichtsignalen met koplampen en contourverlichting bij het omroepen van een TramOps-stremming; dienstregeling altijd precies, zonder grappen."
 }

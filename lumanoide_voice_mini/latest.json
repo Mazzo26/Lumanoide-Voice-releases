@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "date": "2026-12-14",
-  "file": "lumanoide_voice_mini-0.9.4.bin",
-  "size": 2040552,
-  "sha256": "f7b1be8016b14718b20c464eac54761df7a49759bdd9a44ce6d3910ec95a9adc",
-  "notes": "- Wekwoord Hey Gappie v5 (werkmodus): herkent beter, met de opnames van de trainingspagina."
+  "file": "lumanoide_voice_mini-0.9.5.bin",
+  "size": 2041192,
+  "sha256": "f75bc136bf21e7f86c977d6df64e17c80a9d44ff4c0e2097e2f675d54383696a",
+  "notes": "- Dienstregeling altijd precies, zonder grappen."
 }
