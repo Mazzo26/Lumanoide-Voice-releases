@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.3",
-  "date": "2026-12-13",
-  "file": "hey_gappie-0.9.3.bin",
+  "version": "0.9.4",
+  "date": "2026-12-14",
+  "file": "hey_gappie-0.9.4.bin",
   "size": 1989944,
-  "sha256": "3fa0eea54ad469cd81ff673da5ea74fabf696a1e4fdcbdc9104f5bab3c9ad1c8",
-  "notes": "- Koplampen rood bij de wekwoordtraining; foutgeluid als de ElevenLabs-agent na 20 s geen antwoord geeft."
+  "sha256": "79b9e9c64aa67cc5e0ad7e359ec2b0061ba59facafda6964d348bfad4cfce105",
+  "notes": "- Wekwoord Hey Gappie v5: herkent je beter, ook andere stemmen, met de opnames van de trainingspagina."
 }

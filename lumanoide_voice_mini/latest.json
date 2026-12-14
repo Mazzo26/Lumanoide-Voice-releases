@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.3",
-  "date": "2026-12-13",
-  "file": "lumanoide_voice_mini-0.9.3.bin",
+  "version": "0.9.4",
+  "date": "2026-12-14",
+  "file": "lumanoide_voice_mini-0.9.4.bin",
   "size": 2040552,
-  "sha256": "ce7935efb39aaf30c647c78397f3d33ad8899fb8f4ba296b259fdcd12e9c88a9",
-  "notes": "- Foutgeluid als de ElevenLabs-agent na 20 s geen antwoord geeft."
+  "sha256": "f7b1be8016b14718b20c464eac54761df7a49759bdd9a44ce6d3910ec95a9adc",
+  "notes": "- Wekwoord Hey Gappie v5 (werkmodus): herkent beter, met de opnames van de trainingspagina."
 }
