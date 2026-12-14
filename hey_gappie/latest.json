@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.7",
+  "version": "0.9.8",
   "date": "2026-12-14",
-  "file": "hey_gappie-0.9.7.bin",
-  "size": 1997704,
-  "sha256": "b0d3ab1d0c7e0443c4d05402189b1e150012afb0e197692b6382ba9ed4872c65",
-  "notes": "- Antwoorden na een zoekopdracht (Tavily) worden afgewacht in plaats van afgebroken; laatste gebeurtenissen zichtbaar bij Geluid, Spraakkwaliteit."
+  "file": "hey_gappie-0.9.8.bin",
+  "size": 1998136,
+  "sha256": "47363e0df6982a0868d725c8c3b5251764e89c9c78795a93174c231d8d94976a",
+  "notes": "- Laatste gebeurtenissen tonen ook welke berichten ElevenLabs stuurt (om het wachten na een antwoord te onderzoeken)."
 }
