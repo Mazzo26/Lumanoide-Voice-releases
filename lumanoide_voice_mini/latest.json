@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "date": "2026-12-14",
-  "file": "lumanoide_voice_mini-0.9.6.bin",
-  "size": 2043912,
-  "sha256": "6a3fa5b454c8dbfacdeb6ca7f4a3960560e8313861a567e5249f94d7b58dd25a",
-  "notes": "- Minder haperingen in de spraak (slimmere buffer) en een kaart Spraakkwaliteit bij Geluid."
+  "file": "lumanoide_voice_mini-0.9.7.bin",
+  "size": 2048072,
+  "sha256": "01e851fb0a3aa624efce15a45dc4d1f2783361e4d6e1e22cb9971c9b1f68e557",
+  "notes": "- Antwoorden na een zoekopdracht (Tavily) worden afgewacht in plaats van afgebroken; laatste gebeurtenissen zichtbaar bij Geluid, Spraakkwaliteit."
 }

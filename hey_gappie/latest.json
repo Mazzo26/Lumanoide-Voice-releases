@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "date": "2026-12-14",
-  "file": "hey_gappie-0.9.6.bin",
-  "size": 1993592,
-  "sha256": "6672814319d67726cb0b5700da47cf32f4394528d37f484d9e9c1dc36c00090e",
-  "notes": "- Minder haperingen in de spraak (slimmere buffer) en een kaart Spraakkwaliteit bij Geluid."
+  "file": "hey_gappie-0.9.7.bin",
+  "size": 1997704,
+  "sha256": "b0d3ab1d0c7e0443c4d05402189b1e150012afb0e197692b6382ba9ed4872c65",
+  "notes": "- Antwoorden na een zoekopdracht (Tavily) worden afgewacht in plaats van afgebroken; laatste gebeurtenissen zichtbaar bij Geluid, Spraakkwaliteit."
 }
