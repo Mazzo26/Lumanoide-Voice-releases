@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.15",
+  "version": "0.9.16",
   "date": "2026-12-15",
-  "file": "hey_gappie-0.9.15.bin",
-  "size": 2021000,
-  "sha256": "45ac285612b0774c2f80f89166de190e8422723ef25ee382df675ae043f164da",
-  "notes": "- Omroep voor bestuurders: de tekst komt nu uit TramOps ('Attentie bestuurders van lijnen ...', herhaling, 'Allen bedankt, einde bericht')"
+  "file": "hey_gappie-0.9.16.bin",
+  "size": 2021448,
+  "sha256": "7bbebdfd8334d802dbaeacb82b146bd110f5177525e6ca55013cb749a6356dd8",
+  "notes": "- Lange omroep voor bestuurders in delen; MQTT-berichten tot 8 KB (stremming met acht omleidingen)."
 }

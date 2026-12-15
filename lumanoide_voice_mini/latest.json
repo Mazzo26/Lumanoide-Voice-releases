@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.15",
+  "version": "0.9.16",
   "date": "2026-12-15",
-  "file": "lumanoide_voice_mini-0.9.15.bin",
-  "size": 2071080,
-  "sha256": "c58f3a56410ebe0d58c267fdddadf1d37c7a477d0da520449d634355371d2bde",
-  "notes": "- Omroep voor bestuurders: de tekst komt nu uit TramOps ('Attentie bestuurders van lijnen ...', herhaling, 'Allen bedankt, einde bericht')"
+  "file": "lumanoide_voice_mini-0.9.16.bin",
+  "size": 2071528,
+  "sha256": "422138c0e805c143a290d45aa031fe021cdbebc4b8ed5736399c2ed429603dd1",
+  "notes": "- Lange omroep voor bestuurders in delen; MQTT-berichten tot 8 KB (stremming met acht omleidingen)."
 }
