@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.11",
-  "date": "2026-12-14",
-  "file": "lumanoide_voice_mini-0.9.11.bin",
-  "size": 2050648,
-  "sha256": "bdbea573537d40cd35f93927816459fc4103a5f459c0032993404e79b72836db",
-  "notes": "- Zachte vragen van verder weg worden automatisch versterkt voordat ze naar ElevenLabs gaan."
+  "version": "0.9.12",
+  "date": "2026-12-15",
+  "file": "lumanoide_voice_mini-0.9.12.bin",
+  "size": 2050680,
+  "sha256": "4dd2fac1b4c5374ac92039ec2f7424d0c7884cb26e23b16be8c7e8a5a8223d6b",
+  "notes": "- Zachte vragen van verder weg worden ook in de Gemini-modus automatisch versterkt."
 }
