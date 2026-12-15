@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.16",
-  "date": "2026-12-15",
-  "file": "lumanoide_voice_mini-0.9.16.bin",
-  "size": 2071528,
-  "sha256": "422138c0e805c143a290d45aa031fe021cdbebc4b8ed5736399c2ed429603dd1",
-  "notes": "- Lange omroep voor bestuurders in delen; MQTT-berichten tot 8 KB (stremming met acht omleidingen)."
+  "version": "0.9.17",
+  "date": "2026-12-16",
+  "file": "lumanoide_voice_mini-0.9.17.bin",
+  "size": 2072248,
+  "sha256": "99dfecd43f6a6032a55a0287284471c638b99b27b8de2d7600d05702760a1524",
+  "notes": "- Knop Omroep stoppen in TramOps: Lumi houdt op met omroepen, ook wat nog zou komen"
 }

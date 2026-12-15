@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.16",
-  "date": "2026-12-15",
-  "file": "hey_gappie-0.9.16.bin",
-  "size": 2021448,
-  "sha256": "7bbebdfd8334d802dbaeacb82b146bd110f5177525e6ca55013cb749a6356dd8",
-  "notes": "- Lange omroep voor bestuurders in delen; MQTT-berichten tot 8 KB (stremming met acht omleidingen)."
+  "version": "0.9.17",
+  "date": "2026-12-16",
+  "file": "hey_gappie-0.9.17.bin",
+  "size": 2022152,
+  "sha256": "285578df814b084f3a9027661deb5c2bce5428d8b2e38746efe7c1c08a90be73",
+  "notes": "- Knop Omroep stoppen in TramOps: Lumi houdt op met omroepen, ook wat nog zou komen"
 }
