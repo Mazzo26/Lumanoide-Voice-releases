@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.14",
+  "version": "0.9.15",
   "date": "2026-12-15",
-  "file": "lumanoide_voice_mini-0.9.14.bin",
-  "size": 2070776,
-  "sha256": "8e3aeb2e914611b74cb6578d0ed3045aca4887e6bacf2755ca8fd853716200fd",
-  "notes": "- Omroep voor bestuurders: omleiding en inkorting uit TramOps met een aparte knop; vraag 'hoe rijdt lijn 1 om?'"
+  "file": "lumanoide_voice_mini-0.9.15.bin",
+  "size": 2071080,
+  "sha256": "c58f3a56410ebe0d58c267fdddadf1d37c7a477d0da520449d634355371d2bde",
+  "notes": "- Omroep voor bestuurders: de tekst komt nu uit TramOps ('Attentie bestuurders van lijnen ...', herhaling, 'Allen bedankt, einde bericht')"
 }

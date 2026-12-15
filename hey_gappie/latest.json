@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.14",
+  "version": "0.9.15",
   "date": "2026-12-15",
-  "file": "hey_gappie-0.9.14.bin",
-  "size": 2020712,
-  "sha256": "e4ec8034315dcf5f6d1ccf3d09998d7c661eb51741d7f7ccdd161c3df0a4e7e5",
-  "notes": "- Omroep voor bestuurders: omleiding en inkorting uit TramOps met een aparte knop; vraag 'hoe rijdt lijn 1 om?'"
+  "file": "hey_gappie-0.9.15.bin",
+  "size": 2021000,
+  "sha256": "45ac285612b0774c2f80f89166de190e8422723ef25ee382df675ae043f164da",
+  "notes": "- Omroep voor bestuurders: de tekst komt nu uit TramOps ('Attentie bestuurders van lijnen ...', herhaling, 'Allen bedankt, einde bericht')"
 }
