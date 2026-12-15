@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.13",
+  "version": "0.9.14",
   "date": "2026-12-15",
-  "file": "lumanoide_voice_mini-0.9.13.bin",
-  "size": 2064184,
-  "sha256": "f500a06fd53542d4dbb0d7bcfb88a833422c8b8905275f9167bd6128c8a31fc7",
-  "notes": "- Vragen over een dienstwagen of wagennummer (bijv. met welke wagen rijdt de 2-7), beantwoord met live gegevens uit TramOps."
+  "file": "lumanoide_voice_mini-0.9.14.bin",
+  "size": 2070776,
+  "sha256": "8e3aeb2e914611b74cb6578d0ed3045aca4887e6bacf2755ca8fd853716200fd",
+  "notes": "- Omroep voor bestuurders: omleiding en inkorting uit TramOps met een aparte knop; vraag 'hoe rijdt lijn 1 om?'"
 }

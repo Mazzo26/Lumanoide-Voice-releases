@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.13",
+  "version": "0.9.14",
   "date": "2026-12-15",
-  "file": "hey_gappie-0.9.13.bin",
-  "size": 2013960,
-  "sha256": "ac4bf161c1974a7a47df621a1e0df094d2392cf68a0a885f04acbd9feccf69d2",
-  "notes": "- Vragen over een dienstwagen of wagennummer (bijv. met welke wagen rijdt de 2-7), beantwoord met live gegevens uit TramOps."
+  "file": "hey_gappie-0.9.14.bin",
+  "size": 2020712,
+  "sha256": "e4ec8034315dcf5f6d1ccf3d09998d7c661eb51741d7f7ccdd161c3df0a4e7e5",
+  "notes": "- Omroep voor bestuurders: omleiding en inkorting uit TramOps met een aparte knop; vraag 'hoe rijdt lijn 1 om?'"
 }
