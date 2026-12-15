@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.12",
+  "version": "0.9.13",
   "date": "2026-12-15",
-  "file": "hey_gappie-0.9.12.bin",
-  "size": 2000408,
-  "sha256": "d56745c943d0b477a411e0ea4f0a02d936f5abbb7cb3198785b8b9f5d693d0c8",
-  "notes": "- Zachte vragen van verder weg worden ook in de Gemini-modus automatisch versterkt."
+  "file": "hey_gappie-0.9.13.bin",
+  "size": 2013960,
+  "sha256": "ac4bf161c1974a7a47df621a1e0df094d2392cf68a0a885f04acbd9feccf69d2",
+  "notes": "- Vragen over een dienstwagen of wagennummer (bijv. met welke wagen rijdt de 2-7), beantwoord met live gegevens uit TramOps."
 }
