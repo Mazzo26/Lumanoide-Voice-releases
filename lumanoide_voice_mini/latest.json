@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.21",
+  "version": "0.9.22",
   "date": "2026-12-16",
-  "file": "lumanoide_voice_mini-0.9.21.bin",
-  "size": 2082104,
-  "sha256": "de9b1eeb874d9ea05da7912d797226550a0512001b94ba133b1ce30f6515bac2",
-  "notes": "- Gappie: tramlampen met spraak instellen (zet de koplampen op blauw), per lampgroep kleur, helderheid en animatie"
+  "file": "lumanoide_voice_mini-0.9.22.bin",
+  "size": 2083096,
+  "sha256": "d35ba69618d0d3d8c0e79443dfbc4b495779bb050d75e2437f94deab449d4142",
+  "notes": "- Instelling Zelf omroepen (tab Werkmodus): uit = kent de stremmingen voor vragen, maar roept niets om"
 }

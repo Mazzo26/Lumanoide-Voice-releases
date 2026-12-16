@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.21",
+  "version": "0.9.22",
   "date": "2026-12-16",
-  "file": "hey_gappie-0.9.21.bin",
-  "size": 2031928,
-  "sha256": "d64b361e1dec952c9ae12608e6a3bc42c29eca3ef6d82d5392a54671a4f36097",
-  "notes": "- Gappie: tramlampen met spraak instellen (zet de koplampen op blauw), per lampgroep kleur, helderheid en animatie"
+  "file": "hey_gappie-0.9.22.bin",
+  "size": 2032904,
+  "sha256": "21ccb09fdd718a4d6b8ed97ad43fd14e98ac092c71e8b54ebee42a8a8533859d",
+  "notes": "- Instelling Zelf omroepen (tab Werkmodus): uit = kent de stremmingen voor vragen, maar roept niets om"
 }
