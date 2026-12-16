@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "lumanoide_voice_mini",
-  "version": "0.9.19",
+  "version": "0.9.20",
   "date": "2026-12-16",
-  "file": "lumanoide_voice_mini-0.9.19.bin",
-  "size": 2074600,
-  "sha256": "a0bfa9bbd683aba164d9111a4d6506499dc9dd8f09b0bf575abb7b53a8cd0bc0",
-  "notes": "- Vraag je naar een lijn of dienstwagen (de 12-3), dan noemt Gappie eerst de lopende stremming van die lijn"
+  "file": "lumanoide_voice_mini-0.9.20.bin",
+  "size": 2075864,
+  "sha256": "dcc8281edab5f603812ac3070ac8dfac72a32192bc506e3f715972b05369f212",
+  "notes": "- Meer lijnen in een vraag (1 en 17); noemt andere lopende stremmingen; logboek toont vraag en antwoord van functies"
 }

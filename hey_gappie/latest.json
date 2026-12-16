@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.19",
+  "version": "0.9.20",
   "date": "2026-12-16",
-  "file": "hey_gappie-0.9.19.bin",
-  "size": 2024600,
-  "sha256": "9ed76fd3d9188971da9d317a22bee05565402bb5725d0847c237dd948ce16514",
-  "notes": "- Vraag je naar een lijn of dienstwagen (de 12-3), dan noemt Gappie eerst de lopende stremming van die lijn"
+  "file": "hey_gappie-0.9.20.bin",
+  "size": 2025864,
+  "sha256": "849443a814b0197889d56e58a692edb85113013dd6609463421ace308abc14ea",
+  "notes": "- Meer lijnen in een vraag (1 en 17); noemt andere lopende stremmingen; logboek toont vraag en antwoord van functies"
 }
