@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.20",
+  "version": "0.9.21",
   "date": "2026-12-16",
-  "file": "hey_gappie-0.9.20.bin",
-  "size": 2025864,
-  "sha256": "849443a814b0197889d56e58a692edb85113013dd6609463421ace308abc14ea",
-  "notes": "- Meer lijnen in een vraag (1 en 17); noemt andere lopende stremmingen; logboek toont vraag en antwoord van functies"
+  "file": "hey_gappie-0.9.21.bin",
+  "size": 2031928,
+  "sha256": "d64b361e1dec952c9ae12608e6a3bc42c29eca3ef6d82d5392a54671a4f36097",
+  "notes": "- Gappie: tramlampen met spraak instellen (zet de koplampen op blauw), per lampgroep kleur, helderheid en animatie"
 }
