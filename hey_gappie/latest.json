@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.17",
+  "version": "0.9.18",
   "date": "2026-12-16",
-  "file": "hey_gappie-0.9.17.bin",
-  "size": 2022152,
-  "sha256": "285578df814b084f3a9027661deb5c2bce5428d8b2e38746efe7c1c08a90be73",
-  "notes": "- Knop Omroep stoppen in TramOps: Lumi houdt op met omroepen, ook wat nog zou komen"
+  "file": "hey_gappie-0.9.18.bin",
+  "size": 2024168,
+  "sha256": "45375af4b58f933feec72255a32780e3d171b5a6af6f247dce8686fdeb6ccc22",
+  "notes": "- Gappie en Lumi kennen elke lopende stremming uit TramOps, ook zonder omleiding: vraag wat er met een lijn aan de hand is"
 }
