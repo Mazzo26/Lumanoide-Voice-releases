@@ -1,10 +1,10 @@
 {
   "format": 1,
   "project": "hey_gappie",
-  "version": "0.9.18",
+  "version": "0.9.19",
   "date": "2026-12-16",
-  "file": "hey_gappie-0.9.18.bin",
-  "size": 2024168,
-  "sha256": "45375af4b58f933feec72255a32780e3d171b5a6af6f247dce8686fdeb6ccc22",
-  "notes": "- Gappie en Lumi kennen elke lopende stremming uit TramOps, ook zonder omleiding: vraag wat er met een lijn aan de hand is"
+  "file": "hey_gappie-0.9.19.bin",
+  "size": 2024600,
+  "sha256": "9ed76fd3d9188971da9d317a22bee05565402bb5725d0847c237dd948ce16514",
+  "notes": "- Vraag je naar een lijn of dienstwagen (de 12-3), dan noemt Gappie eerst de lopende stremming van die lijn"
 }
